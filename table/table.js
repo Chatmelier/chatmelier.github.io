@@ -97,6 +97,7 @@ const TEXTES = {
     mesGouts: 'Mes goûts et mon plat',
     nePasBoireLigne: 'Ne boit pas ce soir',
     retourTable: 'Retour à la table',
+    liquoreux: 'Liquoreux',
     devineUn: '≈ : palais encore deviné, {liste}. Ses accords restent prudents et se précisent à chaque vin noté.',
     devinePlusieurs: '≈ : palais encore devinés, {liste}. Leurs accords restent prudents et se précisent à chaque vin noté.',
     connuA: '{nom} (connu à {pct} %)',
@@ -132,6 +133,9 @@ const TEXTES = {
     couleursNoms: { Rouge: 'Rouge', Blanc: 'Blanc', 'Rosé': 'Rosé', Bulles: 'Bulles' },
     aversionsNoms: { tanin: 'Tanins durs', 'boisé': 'Boisé marqué', acide: 'Acidité vive', 'sucré': 'Vins sucrés' },
     // Les cinq curseurs de l'app (V2.6), chacun entre ses deux bouts.
+    // Le lexique sous les curseurs, en sensations de tous les jours (03/12) : le même que dans l'app.
+    motsDuGout: "Que veulent dire ces mots ?",
+    lexique: [["Sec ou doux", "Le sucre qu'on sent sur la langue. Sec : pas plus qu'un thé sans sucre. Doux : comme une compote, ou du miel."], ["Rond ou vif", "Ce qui fait saliver. Vif : comme un zeste de citron ou une pomme verte. Rond : doux et coulant, comme une poire bien mûre."], ["Léger ou puissant", "Le poids en bouche. Léger : comme du lait écrémé. Puissant : comme de la crème entière."], ["Tanins", "Ce qui assèche la bouche et accroche les gencives. Souples : à peine. Fermes : comme un thé trop infusé."], ["Boisé", "Ce que donne le fût de chêne : vanille, pain grillé, toasté, un peu de fumé — comme une brioche dorée."]],
     curseurs: [['sweetness', 'Sec', 'Doux'], ['acidity', 'Rond', 'Vif'], ['body', 'Léger', 'Puissant'], ['tannin', 'Tanins souples', 'Tanins fermes'], ['oak', 'Sans bois', 'Boisé']],
     votrePlat: 'Ce que vous mangez (le plus proche)',
     platsNoms: { viande: '🥩 Viande rouge', poisson: '🐟 Poisson, fruits de mer', volaille: '🍗 Volaille, porc, veau', fromage: '🧀 Fromages', pates: '🍝 Pâtes, risotto, pizza', dessert: '🍰 Dessert' },
@@ -191,6 +195,7 @@ const TEXTES = {
     mesGouts: 'My tastes and my dish',
     nePasBoireLigne: 'Not drinking tonight',
     retourTable: 'Back to the table',
+    liquoreux: 'Sweet',
     devineUn: '≈: palate still guessed, {liste}. Its matches stay cautious and sharpen with every wine rated.',
     devinePlusieurs: '≈: palates still guessed, {liste}. Their matches stay cautious and sharpen with every wine rated.',
     connuA: '{nom} ({pct}% known)',
@@ -226,6 +231,9 @@ const TEXTES = {
     couleursNoms: { Rouge: 'Red', Blanc: 'White', 'Rosé': 'Rosé', Bulles: 'Sparkling' },
     aversionsNoms: { tanin: 'Firm tannins', 'boisé': 'Heavy oak', acide: 'Sharp acidity', 'sucré': 'Sweet wines' },
     // Les cinq curseurs de l'app (V2.6), chacun entre ses deux bouts.
+    // Le lexique sous les curseurs, en sensations de tous les jours (03/12) : le même que dans l'app.
+    motsDuGout: "What do these words mean?",
+    lexique: [["Dry or sweet", "The sugar you taste on your tongue. Dry: no more than unsweetened tea. Sweet: like stewed apples, or honey."], ["Soft or crisp", "What makes your mouth water. Crisp: like lemon zest or a green apple. Soft: smooth and mellow, like a ripe pear."], ["Light or full", "The weight in your mouth. Light: like skimmed milk. Full: like double cream."], ["Tannins", "What dries your mouth and grips your gums. Soft: barely. Firm: like over-brewed tea."], ["Oak", "What the oak barrel gives: vanilla, toast, a hint of smoke — like a golden brioche."]],
     curseurs: [['sweetness', 'Dry', 'Sweet'], ['acidity', 'Soft', 'Crisp'], ['body', 'Light', 'Full'], ['tannin', 'Soft tannins', 'Firm tannins'], ['oak', 'Unoaked', 'Oaky']],
     votrePlat: 'What you\'re eating (closest match)',
     platsNoms: { viande: '🥩 Red meat', poisson: '🐟 Fish, seafood', volaille: '🍗 Poultry, pork, veal', fromage: '🧀 Cheese', pates: '🍝 Pasta, risotto, pizza', dessert: '🍰 Dessert' },
@@ -285,6 +293,7 @@ const TEXTES = {
     mesGouts: 'Mis gustos y mi plato',
     nePasBoireLigne: 'No bebe esta noche',
     retourTable: 'Volver a la mesa',
+    liquoreux: 'Dulce',
     devineUn: '≈: paladar aún estimado, {liste}. Sus afinidades siguen siendo prudentes y se afinan con cada vino valorado.',
     devinePlusieurs: '≈: paladares aún estimados, {liste}. Sus afinidades siguen siendo prudentes y se afinan con cada vino valorado.',
     connuA: '{nom} (conocido al {pct} %)',
@@ -320,6 +329,9 @@ const TEXTES = {
     couleursNoms: { Rouge: 'Tinto', Blanc: 'Blanco', 'Rosé': 'Rosado', Bulles: 'Espumoso' },
     aversionsNoms: { tanin: 'Taninos duros', 'boisé': 'Madera marcada', acide: 'Acidez viva', 'sucré': 'Vinos dulces' },
     // Les cinq curseurs de l'app (V2.6), chacun entre ses deux bouts.
+    // Le lexique sous les curseurs, en sensations de tous les jours (03/12) : le même que dans l'app.
+    motsDuGout: "¿Qué quieren decir estas palabras?",
+    lexique: [["Seco o dulce", "El azúcar que notas en la lengua. Seco: como un té sin azúcar. Dulce: como una compota, o miel."], ["Redondo o vivo", "Lo que te hace salivar. Vivo: como la piel de limón o una manzana verde. Redondo: suave y untuoso, como una pera madura."], ["Ligero o potente", "El peso en la boca. Ligero: como la leche desnatada. Potente: como la nata."], ["Taninos", "Lo que seca la boca y se agarra a las encías. Suaves: apenas. Firmes: como un té demasiado reposado."], ["Madera", "Lo que da la barrica de roble: vainilla, pan tostado, un toque ahumado, como un bollo dorado."]],
     curseurs: [['sweetness', 'Seco', 'Dulce'], ['acidity', 'Redondo', 'Vivo'], ['body', 'Ligero', 'Potente'], ['tannin', 'Taninos suaves', 'Taninos firmes'], ['oak', 'Sin madera', 'Madera']],
     votrePlat: 'Lo que vas a comer (lo más parecido)',
     platsNoms: { viande: '🥩 Carne roja', poisson: '🐟 Pescado, marisco', volaille: '🍗 Ave, cerdo, ternera', fromage: '🧀 Quesos', pates: '🍝 Pasta, risotto, pizza', dessert: '🍰 Postre' },
@@ -379,6 +391,7 @@ const TEXTES = {
     mesGouts: 'I miei gusti e il mio piatto',
     nePasBoireLigne: 'Stasera non beve',
     retourTable: 'Torna al tavolo',
+    liquoreux: 'Dolce',
     devineUn: '≈: palato ancora stimato, {liste}. Le sue affinità restano prudenti e si precisano a ogni vino votato.',
     devinePlusieurs: '≈: palati ancora stimati, {liste}. Le loro affinità restano prudenti e si precisano a ogni vino votato.',
     connuA: '{nom} (conosciuto al {pct}%)',
@@ -414,6 +427,9 @@ const TEXTES = {
     couleursNoms: { Rouge: 'Rosso', Blanc: 'Bianco', 'Rosé': 'Rosato', Bulles: 'Bollicine' },
     aversionsNoms: { tanin: 'Tannini duri', 'boisé': 'Legno marcato', acide: 'Acidità spiccata', 'sucré': 'Vini dolci' },
     // Les cinq curseurs de l'app (V2.6), chacun entre ses deux bouts.
+    // Le lexique sous les curseurs, en sensations de tous les jours (03/12) : le même que dans l'app.
+    motsDuGout: "Cosa vogliono dire queste parole?",
+    lexique: [["Secco o dolce", "Lo zucchero che senti sulla lingua. Secco: come un tè senza zucchero. Dolce: come una composta, o il miele."], ["Morbido o vivace", "Ciò che fa salivare. Vivace: come la scorza di limone o una mela verde. Morbido: dolce e scorrevole, come una pera matura."], ["Leggero o potente", "Il peso in bocca. Leggero: come il latte scremato. Potente: come la panna."], ["Tannini", "Ciò che asciuga la bocca e si aggrappa alle gengive. Morbidi: appena. Decisi: come un tè lasciato in infusione troppo a lungo."], ["Legno", "Ciò che dà la botte di rovere: vaniglia, pane tostato, un tocco affumicato, come una brioche dorata."]],
     curseurs: [['sweetness', 'Secco', 'Dolce'], ['acidity', 'Morbido', 'Vivace'], ['body', 'Leggero', 'Potente'], ['tannin', 'Tannini morbidi', 'Tannini decisi'], ['oak', 'Senza legno', 'Legno']],
     votrePlat: 'Cosa mangi (il più vicino)',
     platsNoms: { viande: '🥩 Carne rossa', poisson: '🐟 Pesce, frutti di mare', volaille: '🍗 Pollame, maiale, vitello', fromage: '🧀 Formaggi', pates: '🍝 Pasta, risotto, pizza', dessert: '🍰 Dolce' },
@@ -449,7 +465,12 @@ const ARCHETYPES = {
   'Sans préférences déclarées': { en: 'No stated preferences', es: 'Sin preferencias indicadas', it: 'Nessuna preferenza indicata' },
   'Ne boit pas ce soir': { en: 'Not drinking tonight', es: 'No bebe esta noche', it: 'Stasera non beve' },
 };
-const archetypeLu = (a) => (LANGUE === 'fr' ? a : ARCHETYPES[a]?.[LANGUE] ?? a);
+// Dans les deux sens (03/12) : la clé française, ou un libellé déjà traduit par l'app d'un convive.
+const VERS_LA_CLE = new Map(Object.entries(ARCHETYPES).flatMap(([cle, tr]) => Object.values(tr).map((v) => [v, cle])));
+const archetypeLu = (a) => {
+  const cle = ARCHETYPES[a] ? a : (VERS_LA_CLE.get(a) ?? a);
+  return LANGUE === 'fr' ? cle : (ARCHETYPES[cle]?.[LANGUE] ?? a);
+};
 
 // ---------------------------------------------------------------------------
 // Session anonyme, ouverte au premier geste (rejoindre), gardée dans ce navigateur.
@@ -633,10 +654,14 @@ const etat = {
   menu: null,
   prenomSaisi: '',
   empreinte: null,
+  empreinteDuChoix: null,
+  // « Autres choix » ouverts : ils le restent d'un dessin à l'autre.
+  autresOuverts: false,
   // Les arrivées (02/12) : les prénoms déjà lus (null avant la première lecture), l'heure de chaque
   // arrivée, le bandeau, et la bouteille montrée en dernier (pour animer son changement).
   connus: null,
   arrivees: new Map(),
+  minuteursDArrivee: [],
   annonce: null,
   dernierHeros: null,
 };
@@ -665,6 +690,18 @@ function el(balise, attributs = {}, ...enfants) {
     n.append(e instanceof Node ? e : document.createTextNode(String(e)));
   }
   return n;
+}
+
+// Une action réseau à la fois par bouton (03/12) : verrouillé, un anneau doré, et le verrou tombe à la fin
+// (même en erreur). Zéro double envoi, zéro clic mort.
+async function avecAttente(bouton, action) {
+  if (bouton?.getAttribute('aria-busy') === 'true') return undefined;
+  if (bouton) { bouton.setAttribute('aria-busy', 'true'); bouton.disabled = true; }
+  try {
+    return await action();
+  } finally {
+    if (bouton?.isConnected) { bouton.removeAttribute('aria-busy'); bouton.disabled = false; }
+  }
 }
 
 const racine = document.getElementById('app');
@@ -720,7 +757,7 @@ function ecranErreur() {
 // Le choix de la table en haut, « À table (n) », puis « Ce soir, on boit » une fois la bouteille prise.
 // ---------------------------------------------------------------------------
 const visageDuScore = (s) => (s >= 80 ? '😊' : s >= 65 ? '🙂' : s >= 50 ? '😐' : '😕');
-const COULEURS_DU_JOURNAL = { red: 'Rouge', white: 'Blanc', rose: 'Rosé', sparkling: 'Bulles' };
+const COULEURS_DU_JOURNAL = { red: 'Rouge', white: 'Blanc', rose: 'Rosé', sparkling: 'Bulles', dessert: 'Liquoreux' };
 
 function blocAnnonce() {
   return el('div', { id: 'annonce', role: 'status' },
@@ -733,22 +770,17 @@ function annoncerLArrivee(nom) {
   etat.annonce = t('arrive', { nom });
   // Le navigateur ne vibre qu'après un premier toucher de la page : sans lui, on ne demande pas.
   try { if (navigator.userActivation?.hasBeenActive !== false) navigator.vibrate?.(80); } catch { /* refusé : rien */ }
-  for (const ms of [1500, 3000, 4000]) {
-    setTimeout(() => {
-      if (ms === 3000) etat.annonce = null;
-      redessinerLaTable();
-    }, ms);
-  }
+  for (const m of etat.minuteursDArrivee) clearTimeout(m);
+  etat.minuteursDArrivee = [1500, 3000, 4000].map((ms) => setTimeout(() => {
+    if (ms === 3000) etat.annonce = null;
+    redessinerLaTable();
+  }, ms));
 }
 
-/** Sans toucher au formulaire sous les doigts de l'invité qui n'est pas encore assis. */
+/** Seulement le bandeau et « À table » : ni le formulaire en cours, ni les « Autres choix » ouverts (03/12). */
 function redessinerLaTable() {
-  if (!lire(CLE_NOM(), '') || etat.modeProfil) {
-    remplacer('annonce', blocAnnonce());
-    remplacer('convives', blocATable());
-  } else {
-    rendre();
-  }
+  remplacer('annonce', blocAnnonce());
+  remplacer('convives', blocATable());
 }
 
 function blocATable() {
@@ -780,7 +812,8 @@ function blocATable() {
 }
 
 function detailsDuVin(v) {
-  const couleur = T.couleursNoms[COULEURS_DU_JOURNAL[v.couleur]] || null;
+  const cle = COULEURS_DU_JOURNAL[v.couleur];
+  const couleur = cle === 'Liquoreux' ? t('liquoreux') : (T.couleursNoms[cle] || null);
   return [couleur, v.producteur].filter(Boolean).join(' · ');
 }
 
@@ -817,7 +850,7 @@ function blocLeChoix() {
       el('p', { class: 'surtitre' }, t(cave ? 'leChoixCave' : 'leChoix')),
       el('section', { class: `carte or vin heros${change ? ' change' : ''}` }, vin(heros, true),
         el('p', { class: 'pied' }, t('piedInvite')))),
-    n ? el('details', { class: 'autres' },
+    n ? el('details', { class: 'autres', open: etat.autresOuverts, ontoggle: (e) => { etat.autresOuverts = e.currentTarget.open; } },
       el('summary', {}, t('autresChoix', { n })),
       el('div', { class: 'pile' }, autres.map((v) => el('section', { class: 'carte vin' }, vin(v, false))), paire)) : null,
   );
@@ -985,6 +1018,9 @@ function blocProfil() {
     el('p', { class: 'discret' }, t(estUnComptoir() ? 'vosGoutsAideComptoir' : 'vosGoutsAide')),
     dessin,
     curseurs,
+    el('details', { class: 'autres lexique' },
+      el('summary', {}, T.motsDuGout),
+      T.lexique.map(([mot, exemple]) => el('p', { class: 'discret' }, el('strong', {}, mot), ' — ', exemple))),
     el('label', {}, t('couleurs')), puces(etat.couleurs, T.couleursNoms),
     el('label', {}, t('aversions')), puces(etat.aversions, T.aversionsNoms),
     estUnComptoir() ? null : el('label', {}, t('votrePlat')),
@@ -996,14 +1032,14 @@ function blocProfil() {
         if (etat.plat) e.currentTarget.setAttribute('aria-pressed', 'true');
       },
     }, libelle))),
-    el('button', { class: 'principal', onclick: () => rejoindre({}) }, t(estUnComptoir() ? 'rejoindreComptoir' : 'rejoindre')),
-    assis ? null : el('button', { class: 'lien', onclick: () => rejoindre({ sansPreferences: true }) }, t('justeMonPrenom')),
+    el('button', { class: 'principal', onclick: (e) => avecAttente(e.currentTarget, () => rejoindre({})) }, t(estUnComptoir() ? 'rejoindreComptoir' : 'rejoindre')),
+    assis ? null : el('button', { class: 'lien', onclick: (e) => avecAttente(e.currentTarget, () => rejoindre({ sansPreferences: true })) }, t('justeMonPrenom')),
     lire(CLE_MODE(), '') === 'sans_boire' ? null
-      : el('button', { class: 'lien', onclick: () => rejoindre({ sansPreferences: true, neBoitPas: true }) }, t('jeNeBoisPas')),
+      : el('button', { class: 'lien', onclick: (e) => avecAttente(e.currentTarget, () => rejoindre({ sansPreferences: true, neBoitPas: true })) }, t('jeNeBoisPas')),
   );
 }
 
-function blocChoix() {
+function blocChoix({ lectureSeule = false } = {}) {
   if (!etat.choix.length) return null;
   const sansBoire = lire(CLE_MODE(), '') === 'sans_boire';
   const notes = lire(CLE_NOTES(), {});
@@ -1012,8 +1048,8 @@ function blocChoix() {
   return el('section', { class: 'carte or ce-soir' },
     el('p', { class: 'surtitre' }, t(etat.menu?.cave === true ? 'ceSoirOnOuvre' : 'ceSoirOnBoit')),
     etat.choix.map((v, i) => {
-      const libelle = `${v.nom}${v.millesime ? ` ${v.millesime}` : ''}`;
-      if (sansBoire) return el('p', { class: i === 0 ? 'nom grand' : 'nom' }, libelle);
+      const libelle = `${v.nom}${v.millesime && !String(v.nom).includes(String(v.millesime)) ? ` ${v.millesime}` : ''}`;
+      if (sansBoire || lectureSeule) return el('p', { class: i === 0 ? 'nom grand' : 'nom' }, libelle);
       if (notes[v.cle] !== undefined) {
         return el('p', { class: 'nom' }, `${libelle} — ${visages[valeurs.indexOf(notes[v.cle])] || '✓'} ${t('note')}`);
       }
@@ -1033,7 +1069,7 @@ function blocChoix() {
         n.visage === null ? null : el('div', { class: 'puces' }, [['yes', t('oui')], ['maybe', t('peutEtre')], ['no', t('non')]].map(([cle, lib]) => el('button', {
           class: 'puce', 'aria-pressed': n.racheter === cle ? 'true' : 'false', onclick: () => { n.racheter = n.racheter === cle ? null : cle; rendre(); },
         }, lib))),
-        el('button', { class: 'principal', disabled: n.visage === null, onclick: () => enregistrerLaNote(v, valeurs[n.visage], n.racheter) }, t('enregistrer')),
+        el('button', { class: 'principal', disabled: n.visage === null || n.envoi === true, 'aria-busy': n.envoi ? 'true' : null, onclick: (e) => avecAttente(e.currentTarget, () => enregistrerLaNote(v, valeurs[n.visage], n.racheter)) }, t('enregistrer')),
       );
     }),
   );
@@ -1062,12 +1098,17 @@ async function enregistrerAuJournal(vin, note, racheter) {
 }
 
 async function enregistrerLaNote(vin, note, racheter) {
+  if (etat.noteEnCours?.envoi) return;
+  if (etat.noteEnCours) etat.noteEnCours.envoi = true;
+  rendre();
   try {
     await enregistrerAuJournal(vin, note, racheter);
     noterEvenement('invite_web_note');
   } catch (e) {
     // Sans compte possible, la note reste sur ce téléphone (blocGarder le dit).
     if (!(e instanceof SansSession)) {
+      if (etat.noteEnCours) etat.noteEnCours.envoi = false;
+      rendre();
       alert(t('noteEchec'));
       return;
     }
@@ -1099,7 +1140,7 @@ function blocGarder() {
     el('p', { class: 'discret' }, t('garderAide')),
     (etat.codeReprise ||= codeDejaObtenu())
       ? [el('label', {}, t('codeReprise')), el('p', { class: 'code-reprise' }, etat.codeReprise)]
-      : el('button', { class: 'principal', onclick: obtenirUnCode }, t('garderBouton')),
+      : el('button', { class: 'principal', onclick: (e) => avecAttente(e.currentTarget, obtenirUnCode) }, t('garderBouton')),
     ios && !APP_STORE ? el('p', { class: 'discret' }, t('iphone')) : installer,
   );
 }
@@ -1217,7 +1258,7 @@ function blocComptoir() {
             ? el('button', { class: 'lien', onclick: () => { etat.verreEnCours = cle; rendre(); } }, `${visageDe(miens)} ${t('note')} · ${t('changer')}`)
             : el('div', { class: 'visages' }, VISAGES.map((f, i) => el('button', {
                 class: 'visage', 'aria-label': `${NOTES_DES_VISAGES[i]} / 10`,
-                onclick: () => noterUnVerre(w, NOTES_DES_VISAGES[i]),
+                onclick: (e) => avecAttente(e.currentTarget, () => noterUnVerre(w, NOTES_DES_VISAGES[i])),
               }, f))),
         );
       }),
@@ -1274,6 +1315,7 @@ function rendre() {
     // Pas encore assis : s'asseoir d'abord. Assis, « Mes goûts et mon plat » (sa ligne à table).
     return afficher(entete, bandeau, blocAnnonce(),
       assis ? el('button', { class: 'lien', onclick: () => { etat.modeProfil = false; rendre(); } }, `← ${t('retourTable')}`) : null,
+      assis || estUnComptoir() ? null : blocChoix({ lectureSeule: true }),
       blocProfil(),
       assis || estUnComptoir() ? null : blocLeChoix(),
       blocATable(),
@@ -1339,7 +1381,12 @@ async function rafraichir() {
 
   const empreinte = JSON.stringify([etat.restaurant, etat.convives, etat.resultat, etat.choix, Boolean(etat.menu)]);
   if (empreinte === etat.empreinte) return;
+  // Seuls les convives ont changé (une arrivée, un plat) : le bandeau et « À table », pas tout l'écran (03/12).
+  const empreinteDuChoix = JSON.stringify([etat.restaurant, etat.resultat, etat.choix, Boolean(etat.menu)]);
+  const seulementLesConvives = etat.empreinte !== null && empreinteDuChoix === etat.empreinteDuChoix;
   etat.empreinte = empreinte;
+  etat.empreinteDuChoix = empreinteDuChoix;
+  if (seulementLesConvives) return redessinerLaTable();
   if (!lire(CLE_NOM(), '') || etat.modeProfil) {
     // Le formulaire ne bouge pas sous les doigts de l'invité : seuls la table et le podium.
     remplacer('annonce', blocAnnonce());
